@@ -15,12 +15,12 @@
 * lidarr
 * overseer
 * prowlarr
-* sabnzbd
-* sonarr
-* sonarr-anime (sonarr)
 * radarr
 * radarr-4K (radarr)
 * recyclarr
+* sabnzbd
+* sonarr
+* sonarr-anime (sonarr)
 # network_apps
 * pihole
 # plex_apps
