@@ -33,8 +33,8 @@ The docker_user and docker_group must be granted recursive full control permissi
 * container_management/
   * docker-compse.yaml
   * .env (simlinked to ../.env)
-  * watchtower/
   * socket-proxy-watchtower/
+  * watchtower/
 * general_apps/
   * docker-compse.yaml
   * .env (simlinked to ../.env)
