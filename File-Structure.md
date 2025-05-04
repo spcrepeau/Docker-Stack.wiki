@@ -1,3 +1,32 @@
+# Data folder
+* media
+  * anime
+  * books
+  * emulation
+  * movies
+  * movies-4K
+  * music
+  * tv
+  * tv-kids
+* trash
+  * lidarr
+  * radarr
+  * rdarr-4K
+  * sonarr
+  * sonarr-anime
+* usenet
+  * completed
+    * anime
+    * books
+    * misc
+    * movies
+    * movies-4K
+    * music
+    * tv
+  * intermediate
+  * nzb
+  * scripts
+# Docker folder
 - .env
 - container_management/
   - docker-compse.yaml
