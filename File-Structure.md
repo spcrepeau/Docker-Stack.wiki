@@ -32,19 +32,19 @@ The docker_user and docker_group must be granted recursive full control permissi
 * .env
 * container_management/
   * docker-compse.yaml
-  * .env (simlinked to ../.env)
+  * .env (simlink from ../.env)
   * socket-proxy-watchtower/
   * watchtower/
 * general_apps/
   * docker-compse.yaml
-  * .env (simlinked to ../.env)
+  * .env (simlink from ../.env)
   * heimdall/
   * librespeed/
   * organizr/
   * theme-park/
 * media_app/
   * docker-compse.yaml
-  * .env (simlinked to ../.env)
+  * .env (simlink from ../.env)
   * calibre/
   * calibre-web/
   * romm/
@@ -57,7 +57,7 @@ The docker_user and docker_group must be granted recursive full control permissi
     * romm-db_MySQLPassword.txt
 * media_manangement/
   * docker-compse.yaml
-  * .env (simlinked to ../.env)
+  * .env (simlink from ../.env)
   * lidarr/
   * overseer/
   * prowlarr/
@@ -74,13 +74,13 @@ The docker_user and docker_group must be granted recursive full control permissi
   * sonarr-anime/
 * network_apps/
   * docker-compse.yaml
-  * .env (simlinked to ../.env)
+  * .env (simlink from ../.env)
   * pihole/
   * secrets/
     * pihole_WebServerAPIPassword.txt
 * plex_apps/
   * docker-compse.yaml
-  * .env (simlinked to ../.env)
+  * .env (simlink from ../.env)
   * kometa/
     * config.yaml
     * .env
