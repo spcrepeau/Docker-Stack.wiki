@@ -1,5 +1,6 @@
 * *Arr: https://wiki.servarr.com/
 * Kometa: https://kometa.wiki/
+* LSCR: https://www.linuxserver.io/
 * Organizr: https://docs.organizr.app/
 * Overseer: https://docs.overseerr.dev/
 * Plex: https://support.plex.tv/articles/
