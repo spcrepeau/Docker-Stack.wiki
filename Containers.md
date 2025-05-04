@@ -1,6 +1,6 @@
 # container_management
-* watchtower
 * socket-proxy-watchtower (socket-proxy)
+* watchtower
 # general_apps
 * heimdall
 * librespeed
