@@ -1,3 +1,5 @@
+# Permissions
+The docker_user and docker_group must be granted recursive full control permissions at the root of the data and docker folders.
 # Data folder
 * media
   * anime
