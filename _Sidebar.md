@@ -1,4 +1,4 @@
-# Kometa
+### Kometa
 * https://kometa.wiki/
 * https://recyclarr.dev/
 * https://trash-guides.info/
