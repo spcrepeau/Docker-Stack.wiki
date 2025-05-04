@@ -29,41 +29,62 @@ The docker_user and docker_group must be granted recursive full control permissi
   * nzb
   * scripts
 # Docker folder
-- .env
-- container_management/
-  - docker-compse.yaml
-  - .env (simlinked to ../.env)
-- general_apps/
-  - docker-compse.yaml
-  - .env (simlinked to ../.env)
-- media_app/
-  - docker-compse.yaml
-  - .env (simlinked to ../.env)
-  - secrets
-    - romm_IGDBClientID.txt
-    - romm_IGDBClientSecret.txt
-    - romm_RommAuthSecretKey.txt
-    - romm_SteamGrimDBAPIKey.txt
-    - romm-db_MySQLPassword.txt
-- media_manangement/
-  - docker-compse.yaml
-  - .env (simlinked to ../.env)
-  - recyclarr/
-    - recyclarr.yaml
-    - secrets.yaml
-    - includes/
-      - sonarr.yaml
-      - radarr.yaml
-- network_apps/
-  - docker-compse.yaml
-  - .env (simlinked to ../.env)
-  - secrets
-    - pihole_WebServerAPIPassword.txt
-- plex_apps/
-  - docker-compse.yaml
-  - .env (simlinked to ../.env)
-  - kometa/
-    - config.yaml
-    - .env
-  - plexautolanguages/
-    - config.yaml
+* .env
+* container_management/
+  * docker-compse.yaml
+  * .env (simlinked to ../.env)
+  * watchtower/
+  * socket-proxy-watchtower/
+* general_apps/
+  * docker-compse.yaml
+  * .env (simlinked to ../.env)
+  * heimdall/
+  * librespeed/
+  * organizr/
+  * theme-park/
+* media_app/
+  * docker-compse.yaml
+  * .env (simlinked to ../.env)
+  * calibre/
+  * calibre-web/
+  * romm/
+  * romm-db/
+  * secrets/
+    * romm_IGDBClientID.txt
+    * romm_IGDBClientSecret.txt
+    * romm_RommAuthSecretKey.txt
+    * romm_SteamGrimDBAPIKey.txt
+    * romm-db_MySQLPassword.txt
+* media_manangement/
+  * docker-compse.yaml
+  * .env (simlinked to ../.env)
+  * lidarr/
+  * overseer/
+  * prowlarr/
+  * radarr/
+  * radarr-4K/
+  * recyclarr/
+    * recyclarr.yaml
+    * secrets.yaml
+    * includes/
+      * sonarr.yaml
+      * radarr.yaml
+  * sabnzbd/
+  * sonarr/
+  * sonarr-anime/
+* network_apps/
+  * docker-compse.yaml
+  * .env (simlinked to ../.env)
+  * pihole/
+  * secrets/
+    * pihole_WebServerAPIPassword.txt
+* plex_apps/
+  * docker-compse.yaml
+  * .env (simlinked to ../.env)
+  * kometa/
+    * config.yaml
+    * .env
+  * plexautolanguages/
+    * config.yaml
+  * tautulli/
+  * wizarr/
