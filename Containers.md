@@ -12,6 +12,20 @@
   * romm
   * romm-db (mariadb)
 * media_manangement
+  * lidarr
+  * overseer
+  * prowlarr
+  * sabnzbd
+  * sonarr
+  * sonarr-anime (sonarr)
+  * radarr
+  * radarr-4K (radarr)
+  * recyclarr
 * network_apps
+  * pihole
 * plex_apps
+  * kometa
+  * plexautolanguages
+  * tautulli
+  * wizarr
 
