@@ -1,2 +1,12 @@
+# Kometa
 * https://kometa.wiki/
 * https://recyclarr.dev/
+* https://trash-guides.info/
+* https://docs.theme-park.dev/
+* https://wiki.servarr.com/
+* https://docs.organizr.app/
+* https://docs.overseerr.dev/
+* https://docs.romm.app/
+* https://sabnzbd.org/wiki/
+* https://docs.tautulli.com/
+* https://docs.wizarr.dev/
