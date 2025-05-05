@@ -13,7 +13,7 @@ The docker_user and docker_group must be granted recursive full control permissi
 * trash
   * lidarr
   * radarr
-  * rdarr-4K
+  * radarr-4K
   * sonarr
   * sonarr-anime
 * usenet
@@ -31,7 +31,7 @@ The docker_user and docker_group must be granted recursive full control permissi
 # Docker folder
 * .env
 * container_management/
-  * docker-compse.yaml
+  * docker-compose.yaml
   * .env (symlink from ../.env)
   * socket-proxy-watchtower/
   * watchtower/
@@ -43,7 +43,7 @@ The docker_user and docker_group must be granted recursive full control permissi
   * organizr/
   * theme-park/
 * media_app/
-  * docker-compse.yaml
+  * docker-compose.yaml
   * .env (symlink from ../.env)
   * calibre/
   * calibre-web/
@@ -56,7 +56,7 @@ The docker_user and docker_group must be granted recursive full control permissi
     * romm_SteamGrimDBAPIKey.txt
     * romm-db_MySQLPassword.txt
 * media_manangement/
-  * docker-compse.yaml
+  * docker-compose.yaml
   * .env (symlink from ../.env)
   * lidarr/
   * overseer/
@@ -73,13 +73,13 @@ The docker_user and docker_group must be granted recursive full control permissi
   * sonarr/
   * sonarr-anime/
 * network_apps/
-  * docker-compse.yaml
+  * docker-compose.yaml
   * .env (symlink from ../.env)
   * pihole/
   * secrets/
     * pihole_WebServerAPIPassword.txt
 * plex_apps/
-  * docker-compse.yaml
+  * docker-compose.yaml
   * .env (symlink from ../.env)
   * kometa/
     * config.yaml
